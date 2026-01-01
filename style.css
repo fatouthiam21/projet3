@@ -46,7 +46,7 @@ a{
     width: 100%;
 
 }
-/* @media screen and (max-width:768px) {
+@media screen and (max-width:768px) {
     .reserve{
         padding: 20px 10px;
     }
@@ -55,4 +55,4 @@ a{
     }
 
     
-} */
+}
