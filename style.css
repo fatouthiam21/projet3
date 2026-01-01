@@ -1,0 +1,45 @@
+body{
+    font-family: Arial, Helvetica, sans-serif;
+   max-width: 600px;
+   padding: 20px;
+   margin: 0 auto;
+}
+h1, h2{
+    color: brown;
+    text-align: center;
+   
+}
+img{
+    height: 200px;
+    width: 600px;
+}
+h3{
+    font-weight: bold;
+    margin: 0;
+}
+ul{
+    padding: 0;
+    margin: 25px 0 ; 
+}
+li{
+    list-style-type: none;
+    /* display: flex;
+    justify-content: space-between;
+    align-items: baseline;
+    margin-bottom: 10px; */
+
+}
+.prix{
+    float: right;
+    color: brown;
+}
+a{
+    color: aliceblue;
+    text-decoration: none;
+}
+.reserve{
+    padding: 10px;
+    text-align: center;
+    background-color: brown;
+
+}
